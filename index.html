@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Animated Image Gallery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 id="pageTitle">Image Gallery</h1>
+
+<div class="folder-gallery" id="folders">
+    <div class="folder leader" onclick="openGallery('leader')">Leader</div>
+    <div class="folder actor" onclick="openGallery('actor')">Actor</div>
+    <div class="folder animals" onclick="openGallery('animals')">Animals</div>
+</div>
+
+<div class="img-gallery" id="leader">
+    <img src="images/leader/images/image1.jpg">
+    <img src="images/leader/images/image2.jpg">
+    <img src="images/leader/images/image3.webp">
+</div>
+
+<div class="img-gallery" id="actor">
+    <img src="images/actor/actor1.jfif">
+    <img src="images/actor/actor2.jfif">
+    <img src="images/actor/actor3.jfif">
+</div>
+
+<div class="img-gallery" id="animals">
+    <img src="images/animals/animal1.jfif">
+    <img src="images/animals/animal2.jfif">
+    <img src="images/animals/animal3.jfif">
+</div>
+
+<button class="back-btn" id="backBtn" onclick="goBack()">⬅ Back</button>
+
+<div class="lightbox" id="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <img id="lightboxImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
